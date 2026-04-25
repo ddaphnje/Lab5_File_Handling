@@ -1,0 +1,12 @@
+Student: 2025-0753 (Kyla Daphnie Varde )
+Original: Act5_example.txt
+Timestamp: 20260425_184623
+Size: 214 bytes
+Path: C:\Users\daphn\Documents\Varde_Activity_5\backup_2025-0753\Act5_example_2025-0753_20260425_184623.txt
+------------------------------
+Student: 2025-0753 (Kyla Daphnie Varde )
+Original: Act5_example.txt
+Timestamp: 20260425_185441
+Size: 212 bytes
+Path: C:\Users\daphn\Documents\Varde_Activity_5\backup_2025-0753\Act5_example_2025-0753_20260425_185441.txt
+------------------------------
